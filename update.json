@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2.0",
+  "versionCode": 13,
+  "versionName": "1.3.0",
   "apkUrl": "https://raw.githubusercontent.com/player1error/CarSpotter-Updates/main/CarSpotter.apk",
-  "notes": "GitHub HTTPS backup updates and multiple-photo car importing."
+  "notes": "Visible bottom ADD CARS button and app version display."
 }
